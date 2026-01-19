@@ -1,0 +1,5 @@
+# Infrastructure as Code
+# - terraform/    Cloud infrastructure definitions
+# - kubernetes/   K8s manifests & Helm charts
+# - docker/       Docker configurations
+

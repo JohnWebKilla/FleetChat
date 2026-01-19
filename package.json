@@ -1,0 +1,23 @@
+{
+  "name": "fleetchat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Secure messaging platform for the trucking industry",
+  "scripts": {
+    "install:all": "npm install && cd apps/web && npm install && cd ../mobile && npm install",
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:mobile": "cd apps/mobile && npm run dev",
+    "build:web": "cd apps/web && npm run build",
+    "convex:dev": "npx convex dev",
+    "convex:deploy": "npx convex deploy",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "convex": "^1.17.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

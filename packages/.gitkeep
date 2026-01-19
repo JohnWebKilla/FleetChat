@@ -1,0 +1,6 @@
+# Shared packages
+# - shared/      Shared types, utilities, constants
+# - ui/          Shared UI component library
+# - crypto/      Encryption utilities (Signal Protocol)
+# - api-client/  API client SDK
+

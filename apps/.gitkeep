@@ -1,0 +1,6 @@
+# Application workspaces
+# - mobile/    React Native app for iOS & Android
+# - desktop/   Tauri desktop app for Windows & Mac
+# - web/       React web application
+# - admin/     Admin dashboard
+

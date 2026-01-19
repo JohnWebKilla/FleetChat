@@ -1,0 +1,10 @@
+# Backend microservices
+# - api-gateway/          API Gateway (Kong/Express)
+# - auth-service/         Authentication & authorization
+# - messaging-service/    Core real-time messaging
+# - verification-service/ CDL & Company verification
+# - notification-service/ Push notifications
+# - file-service/         File upload & storage
+# - ai-service/           AI features (Smart replies, OCR)
+# - search-service/       Elasticsearch integration
+
